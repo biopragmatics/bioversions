@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-11-30'
-  revision: 1529
+  date: '2026-12-01'
+  revision: 1530
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1561,6 +1561,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-11-30'
     version: '2026-11-29'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2026-12-01'
+    version: '2026-11-30'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -1948,6 +1951,9 @@ database:
   - homepage: https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.263
     retrieved: '2026-11-01'
     version: 5.0.263
+  - homepage: https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.264
+    retrieved: '2026-12-01'
+    version: 5.0.264
   vtype: semver
 - name: Bioinformatics operations, data types, formats, identifiers and topics
   prefix: edam
@@ -2768,6 +2774,8 @@ database:
     version: '2026-10-01'
   - retrieved: '2026-11-01'
     version: '2026-11-01'
+  - retrieved: '2026-12-01'
+    version: '2026-12-01'
   vtype: date
 - name: clinical LABoratory Ontology
   prefix: labo
@@ -3647,6 +3655,10 @@ database:
     homepage: https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/main/src/ontology/releases/2026-10-29
     retrieved: '2026-10-30'
     version: '2026-10-29'
+  - date: '2026-11-30'
+    homepage: https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/main/src/ontology/releases/2026-11-30
+    retrieved: '2026-12-01'
+    version: '2026-11-30'
   vtype: date
 - name: DisGeNet
   releases:
@@ -10387,6 +10399,10 @@ database:
     homepage: https://www.pombase.org/data/releases/pombase-2026-11-01/
     retrieved: '2026-11-02'
     version: '2026-11-01'
+  - date: '2026-12-01'
+    homepage: https://www.pombase.org/data/releases/pombase-2026-12-01/
+    retrieved: '2026-12-01'
+    version: '2026-12-01'
   vtype: date
 - name: Population and Community Ontology
   prefix: pco
@@ -10748,6 +10764,9 @@ database:
   - homepage: https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2026-11-01
     retrieved: '2026-11-01'
     version: '2026-11-01'
+  - homepage: https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2026-12-01
+    retrieved: '2026-12-01'
+    version: '2026-12-01'
   vtype: date
 - name: Radiation Biology Ontology
   prefix: rbo
@@ -11102,6 +11121,8 @@ database:
     version: '2026-11-13'
   - retrieved: '2026-11-24'
     version: '2026-11-20'
+  - retrieved: '2026-12-01'
+    version: '2026-11-27'
   vtype: date
 - name: Rat Strain Ontology
   prefix: rs
@@ -14435,6 +14456,8 @@ database:
     version: '2026-11-29'
   - retrieved: '2026-11-30'
     version: '2026-11-30'
+  - retrieved: '2026-12-01'
+    version: '2026-12-01'
   vtype: date
 - name: SWO (The Software Ontology)
   prefix: swo
@@ -18774,6 +18797,8 @@ database:
     version: '2026-11-27'
   - retrieved: '2026-11-30'
     version: '2026-11-28'
+  - retrieved: '2026-12-01'
+    version: '2026-11-30'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp

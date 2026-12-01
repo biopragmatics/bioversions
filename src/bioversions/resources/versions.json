@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1529,
-    "date": "2026-11-30",
+    "revision": 1530,
+    "date": "2026-12-01",
     "author": "runner"
   },
   "database": [
@@ -2636,6 +2636,11 @@
           "retrieved": "2026-11-30",
           "version": "2026-11-29",
           "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-11-30",
+          "homepage": "https://antibodyregistry.org/"
         }
       ],
       "vtype": "date"
@@ -3333,6 +3338,11 @@
           "retrieved": "2026-11-01",
           "version": "5.0.263",
           "homepage": "https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.263"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "5.0.264",
+          "homepage": "https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.264"
         }
       ],
       "vtype": "semver"
@@ -4842,6 +4852,10 @@
         {
           "retrieved": "2026-11-01",
           "version": "2026-11-01"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-12-01"
         }
       ],
       "vtype": "date"
@@ -6398,6 +6412,12 @@
           "version": "2026-10-29",
           "homepage": "https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/main/src/ontology/releases/2026-10-29",
           "date": "2026-10-29"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-11-30",
+          "homepage": "https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/main/src/ontology/releases/2026-11-30",
+          "date": "2026-11-30"
         }
       ],
       "vtype": "date"
@@ -18721,6 +18741,12 @@
           "version": "2026-11-01",
           "homepage": "https://www.pombase.org/data/releases/pombase-2026-11-01/",
           "date": "2026-11-01"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-12-01",
+          "homepage": "https://www.pombase.org/data/releases/pombase-2026-12-01/",
+          "date": "2026-12-01"
         }
       ],
       "vtype": "date"
@@ -19363,6 +19389,11 @@
           "retrieved": "2026-11-01",
           "version": "2026-11-01",
           "homepage": "https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2026-11-01"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-12-01",
+          "homepage": "https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2026-12-01"
         }
       ],
       "vtype": "date"
@@ -20069,6 +20100,10 @@
         {
           "retrieved": "2026-11-24",
           "version": "2026-11-20"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-11-27"
         }
       ],
       "vtype": "date"
@@ -26602,6 +26637,10 @@
         {
           "retrieved": "2026-11-30",
           "version": "2026-11-30"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-12-01"
         }
       ],
       "vtype": "date"
@@ -34762,6 +34801,10 @@
         {
           "retrieved": "2026-11-30",
           "version": "2026-11-28"
+        },
+        {
+          "retrieved": "2026-12-01",
+          "version": "2026-11-30"
         }
       ],
       "vtype": "date"
