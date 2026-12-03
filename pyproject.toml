@@ -60,7 +60,7 @@ dependencies = [
     "more-click",
     "pyyaml",
     "tqdm",
-    "bioregistry[align]>=0.15.6",
+    "bioregistry[align]>=0.16.0",
     "lxml",
     "pydantic>=2.0",
     "psycopg2-binary",
