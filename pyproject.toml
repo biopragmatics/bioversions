@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.9.6,<1.0"]
+requires = ["uv_build>=0.13.12,<1.0"]
 build-backend = "uv_build"
 
 [project]
@@ -30,6 +30,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: 3 :: Only",
     "Typing :: Typed",
 ]
@@ -52,20 +53,20 @@ requires-python = ">=3.11"
 dependencies = [
     "requests",
     "beautifulsoup4",
-    "pystow[bs4]>=0.9.0",
+    "pystow[bs4]>=0.10.4",
     "click",
     "click-default-group",
     "tabulate",
-    "more_click",
+    "more-click",
     "pyyaml",
     "tqdm",
-    "bioregistry[align]>=0.14.0",
+    "bioregistry[align]>=0.15.6",
     "lxml",
     "pydantic>=2.0",
     "psycopg2-binary",
     "python-dateutil",
-    "class-resolver>=0.7.1",
-    "ror-downloader>=0.0.4",
+    "class-resolver>=0.8.2",
+    "ror-downloader>=0.1.0",
 ]
 
 # see https://peps.python.org/pep-0735/ and https://docs.astral.sh/uv/concepts/dependencies/#dependency-groups
@@ -75,7 +76,7 @@ tests = [
     "coverage[toml]",
 ]
 docs = [
-    "sphinx>=8",
+    "sphinx>=9",
     "sphinx-rtd-theme>=3.0",
     "sphinx-click",
     "sphinx-automodapi",
@@ -85,7 +86,7 @@ lint = [
 ]
 typing = [
     { include-group = "tests" },
-    "mypy>=1.20.2",
+    "mypy",
     "pydantic",
     "types-PyYAML",
     "types-python-dateutil",
@@ -114,8 +115,8 @@ bump = [
     "bump-my-version",
 ]
 build = [
-    "uv>=0.9.6",
-    "uv-build>=0.9.6",
+    "uv>=0.13.12",
+    "uv-build>=0.13.12",
 ]
 release = [
     { include-group = "build" },
@@ -126,7 +127,7 @@ release = [
 # see https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#dependencies-optional-dependencies
 [project.optional-dependencies]
 slack = [
-    "slack_sdk",
+    "slack-sdk",
 ]
 twitter =[
     "tweepy",
