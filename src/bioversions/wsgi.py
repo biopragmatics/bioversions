@@ -1,5 +1,7 @@
 """A web application for listing database versions."""
 
+from __future__ import annotations
+
 from typing import Any
 
 import flask
