@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-04'
-  revision: 1533
+  date: '2026-12-05'
+  revision: 1534
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1570,6 +1570,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-12-03'
     version: '2026-12-03'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2026-12-05'
+    version: '2026-12-04'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -5668,6 +5671,8 @@ database:
     version: '2026-10-06'
   - retrieved: '2026-12-02'
     version: '2026-12-01'
+  - retrieved: '2026-12-05'
+    version: '2026-12-04'
   vtype: date
 - name: Histopathology Ontology
   prefix: hpath
@@ -14475,6 +14480,8 @@ database:
     version: '2026-12-03'
   - retrieved: '2026-12-04'
     version: '2026-12-04'
+  - retrieved: '2026-12-05'
+    version: '2026-12-05'
   vtype: date
 - name: SWO (The Software Ontology)
   prefix: swo
