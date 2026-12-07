@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1535,
-    "date": "2026-12-06",
+    "revision": 1536,
+    "date": "2026-12-07",
     "author": "runner"
   },
   "database": [
@@ -26694,6 +26694,10 @@
         {
           "retrieved": "2026-12-06",
           "version": "2026-12-06"
+        },
+        {
+          "retrieved": "2026-12-07",
+          "version": "2026-12-07"
         }
       ],
       "vtype": "date"
@@ -34874,6 +34878,10 @@
         {
           "retrieved": "2026-12-06",
           "version": "2026-12-04"
+        },
+        {
+          "retrieved": "2026-12-07",
+          "version": "2026-12-05"
         }
       ],
       "vtype": "date"
