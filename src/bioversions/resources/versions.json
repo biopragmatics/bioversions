@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1536,
-    "date": "2026-12-07",
+    "revision": 1537,
+    "date": "2026-12-08",
     "author": "runner"
   },
   "database": [
@@ -2655,6 +2655,11 @@
         {
           "retrieved": "2026-12-05",
           "version": "2026-12-04",
+          "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-08",
+          "version": "2026-12-07",
           "homepage": "https://antibodyregistry.org/"
         }
       ],
@@ -20137,6 +20142,10 @@
         {
           "retrieved": "2026-12-01",
           "version": "2026-11-27"
+        },
+        {
+          "retrieved": "2026-12-08",
+          "version": "2026-12-05"
         }
       ],
       "vtype": "date"
@@ -21134,6 +21143,11 @@
           "retrieved": "2026-11-03",
           "version": "2026-11-02",
           "homepage": "https://download.nlm.nih.gov/umls/kss/rxnorm/RxNorm_full_11022026.zip"
+        },
+        {
+          "retrieved": "2026-12-08",
+          "version": "2026-12-07",
+          "homepage": "https://download.nlm.nih.gov/umls/kss/rxnorm/RxNorm_full_12072026.zip"
         }
       ],
       "vtype": "date"
@@ -26698,6 +26712,10 @@
         {
           "retrieved": "2026-12-07",
           "version": "2026-12-07"
+        },
+        {
+          "retrieved": "2026-12-08",
+          "version": "2026-12-08"
         }
       ],
       "vtype": "date"
@@ -34882,6 +34900,10 @@
         {
           "retrieved": "2026-12-07",
           "version": "2026-12-05"
+        },
+        {
+          "retrieved": "2026-12-08",
+          "version": "2026-12-07"
         }
       ],
       "vtype": "date"
