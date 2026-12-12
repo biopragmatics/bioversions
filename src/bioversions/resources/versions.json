@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1540,
-    "date": "2026-12-11",
+    "revision": 1541,
+    "date": "2026-12-12",
     "author": "runner"
   },
   "database": [
@@ -2675,6 +2675,11 @@
         {
           "retrieved": "2026-12-11",
           "version": "2026-12-10",
+          "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-12",
+          "version": "2026-12-11",
           "homepage": "https://antibodyregistry.org/"
         }
       ],
@@ -26748,6 +26753,10 @@
         {
           "retrieved": "2026-12-11",
           "version": "2026-12-11"
+        },
+        {
+          "retrieved": "2026-12-12",
+          "version": "2026-12-12"
         }
       ],
       "vtype": "date"
@@ -28979,6 +28988,12 @@
           "version": "20261110",
           "homepage": "http://data.wikipathways.org/20261110/",
           "date": "2026-11-10"
+        },
+        {
+          "retrieved": "2026-12-12",
+          "version": "20261211",
+          "homepage": "http://data.wikipathways.org/20261211/",
+          "date": "2026-12-11"
         }
       ],
       "vtype": "date"
@@ -34948,6 +34963,10 @@
         {
           "retrieved": "2026-12-11",
           "version": "2026-12-10"
+        },
+        {
+          "retrieved": "2026-12-12",
+          "version": "2026-12-11"
         }
       ],
       "vtype": "date"
