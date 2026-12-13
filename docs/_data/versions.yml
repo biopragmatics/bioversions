@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-12'
-  revision: 1541
+  date: '2026-12-13'
+  revision: 1542
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -14522,6 +14522,8 @@ database:
     version: '2026-12-11'
   - retrieved: '2026-12-12'
     version: '2026-12-12'
+  - retrieved: '2026-12-13'
+    version: '2026-12-13'
   vtype: date
 - name: SWO (The Software Ontology)
   prefix: swo
@@ -18887,6 +18889,8 @@ database:
     version: '2026-12-10'
   - retrieved: '2026-12-12'
     version: '2026-12-11'
+  - retrieved: '2026-12-13'
+    version: '2026-12-12'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp
