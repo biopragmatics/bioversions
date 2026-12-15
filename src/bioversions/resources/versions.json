@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1543,
-    "date": "2026-12-14",
+    "revision": 1544,
+    "date": "2026-12-15",
     "author": "runner"
   },
   "database": [
@@ -2680,6 +2680,11 @@
         {
           "retrieved": "2026-12-12",
           "version": "2026-12-11",
+          "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-15",
+          "version": "2026-12-15",
           "homepage": "https://antibodyregistry.org/"
         }
       ],
@@ -20171,6 +20176,10 @@
         {
           "retrieved": "2026-12-08",
           "version": "2026-12-05"
+        },
+        {
+          "retrieved": "2026-12-15",
+          "version": "2026-12-11"
         }
       ],
       "vtype": "date"
@@ -26765,6 +26774,10 @@
         {
           "retrieved": "2026-12-14",
           "version": "2026-12-14"
+        },
+        {
+          "retrieved": "2026-12-15",
+          "version": "2026-12-15"
         }
       ],
       "vtype": "date"
@@ -34983,6 +34996,10 @@
         {
           "retrieved": "2026-12-14",
           "version": "2026-12-13"
+        },
+        {
+          "retrieved": "2026-12-15",
+          "version": "2026-12-14"
         }
       ],
       "vtype": "date"
