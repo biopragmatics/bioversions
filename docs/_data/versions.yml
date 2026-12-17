@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-16'
-  revision: 1545
+  date: '2026-12-17'
+  revision: 1546
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1591,6 +1591,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-12-15'
     version: '2026-12-15'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2026-12-17'
+    version: '2026-12-16'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -14535,6 +14538,8 @@ database:
     version: '2026-12-15'
   - retrieved: '2026-12-16'
     version: '2026-12-16'
+  - retrieved: '2026-12-17'
+    version: '2026-12-17'
   vtype: date
 - name: SWO (The Software Ontology)
   prefix: swo

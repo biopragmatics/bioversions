@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1545,
-    "date": "2026-12-16",
+    "revision": 1546,
+    "date": "2026-12-17",
     "author": "runner"
   },
   "database": [
@@ -2685,6 +2685,11 @@
         {
           "retrieved": "2026-12-15",
           "version": "2026-12-15",
+          "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-17",
+          "version": "2026-12-16",
           "homepage": "https://antibodyregistry.org/"
         }
       ],
@@ -26782,6 +26787,10 @@
         {
           "retrieved": "2026-12-16",
           "version": "2026-12-16"
+        },
+        {
+          "retrieved": "2026-12-17",
+          "version": "2026-12-17"
         }
       ],
       "vtype": "date"
