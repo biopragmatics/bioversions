@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1546,
-    "date": "2026-12-17",
+    "revision": 1547,
+    "date": "2026-12-18",
     "author": "runner"
   },
   "database": [
@@ -2690,6 +2690,11 @@
         {
           "retrieved": "2026-12-17",
           "version": "2026-12-16",
+          "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-18",
+          "version": "2026-12-18",
           "homepage": "https://antibodyregistry.org/"
         }
       ],
@@ -8911,6 +8916,11 @@
           "retrieved": "2026-09-10",
           "version": "2026_03",
           "homepage": "https://s3ftp.flybase.org/releases/FB2026_03/"
+        },
+        {
+          "retrieved": "2026-12-18",
+          "version": "2026_04",
+          "homepage": "https://s3ftp.flybase.org/releases/FB2026_04/"
         }
       ],
       "vtype": "month"
@@ -35017,6 +35027,10 @@
         {
           "retrieved": "2026-12-16",
           "version": "2026-12-15"
+        },
+        {
+          "retrieved": "2026-12-18",
+          "version": "2026-12-16"
         }
       ],
       "vtype": "date"

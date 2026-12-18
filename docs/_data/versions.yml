@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-17'
-  revision: 1546
+  date: '2026-12-18'
+  revision: 1547
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1594,6 +1594,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-12-17'
     version: '2026-12-16'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2026-12-18'
+    version: '2026-12-18'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -4969,6 +4972,9 @@ database:
   - homepage: https://s3ftp.flybase.org/releases/FB2026_03/
     retrieved: '2026-09-10'
     version: '2026_03'
+  - homepage: https://s3ftp.flybase.org/releases/FB2026_04/
+    retrieved: '2026-12-18'
+    version: '2026_04'
   vtype: month
 - name: FlyBase Controlled Vocabulary
   prefix: fbcv
@@ -18913,6 +18919,8 @@ database:
     version: '2026-12-14'
   - retrieved: '2026-12-16'
     version: '2026-12-15'
+  - retrieved: '2026-12-18'
+    version: '2026-12-16'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp
