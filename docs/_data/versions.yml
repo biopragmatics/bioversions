@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-19'
-  revision: 1548
+  date: '2026-12-20'
+  revision: 1549
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -18923,6 +18923,8 @@ database:
     version: '2026-12-16'
   - retrieved: '2026-12-19'
     version: '2026-12-17'
+  - retrieved: '2026-12-20'
+    version: '2026-12-18'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp
