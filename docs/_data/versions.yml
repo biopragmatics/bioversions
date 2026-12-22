@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-21'
-  revision: 1550
+  date: '2026-12-22'
+  revision: 1551
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1597,6 +1597,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-12-18'
     version: '2026-12-18'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2026-12-22'
+    version: '2026-12-21'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -11176,6 +11179,8 @@ database:
     version: '2026-12-05'
   - retrieved: '2026-12-15'
     version: '2026-12-11'
+  - retrieved: '2026-12-22'
+    version: '2026-12-18'
   vtype: date
 - name: Rat Strain Ontology
   prefix: rs
@@ -11455,6 +11460,9 @@ database:
   - homepage: https://ftp.ebi.ac.uk/pub/databases/Rfam/15.1/
     retrieved: '2026-01-07'
     version: '15.1'
+  - homepage: https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/
+    retrieved: '2026-12-22'
+    version: '15.2'
   vtype: semver_minor
 - name: Rhea
   prefix: rhea
@@ -18927,6 +18935,8 @@ database:
     version: '2026-12-18'
   - retrieved: '2026-12-21'
     version: '2026-12-19'
+  - retrieved: '2026-12-22'
+    version: '2026-12-20'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp

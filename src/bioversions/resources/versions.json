@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1550,
-    "date": "2026-12-21",
+    "revision": 1551,
+    "date": "2026-12-22",
     "author": "runner"
   },
   "database": [
@@ -2695,6 +2695,11 @@
         {
           "retrieved": "2026-12-18",
           "version": "2026-12-18",
+          "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "version": "2026-12-21",
           "homepage": "https://antibodyregistry.org/"
         }
       ],
@@ -20195,6 +20200,10 @@
         {
           "retrieved": "2026-12-15",
           "version": "2026-12-11"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "version": "2026-12-18"
         }
       ],
       "vtype": "date"
@@ -20737,6 +20746,11 @@
           "retrieved": "2026-01-07",
           "version": "15.1",
           "homepage": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.1/"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "version": "15.2",
+          "homepage": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.2/"
         }
       ],
       "vtype": "semver_minor"
@@ -35043,6 +35057,10 @@
         {
           "retrieved": "2026-12-21",
           "version": "2026-12-19"
+        },
+        {
+          "retrieved": "2026-12-22",
+          "version": "2026-12-20"
         }
       ],
       "vtype": "date"
