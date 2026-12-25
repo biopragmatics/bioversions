@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-24'
-  revision: 1553
+  date: '2026-12-25'
+  revision: 1554
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1606,6 +1606,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-12-24'
     version: '2026-12-23'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2026-12-25'
+    version: '2026-12-24'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -18953,6 +18956,8 @@ database:
     version: '2026-12-21'
   - retrieved: '2026-12-24'
     version: '2026-12-22'
+  - retrieved: '2026-12-25'
+    version: '2026-12-23'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp
