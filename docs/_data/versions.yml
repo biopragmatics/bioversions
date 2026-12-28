@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-27'
-  revision: 1556
+  date: '2026-12-28'
+  revision: 1557
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -12014,6 +12014,8 @@ database:
     version: ddf7382
   - retrieved: '2026-11-26'
     version: 4103e93
+  - retrieved: '2026-12-28'
+    version: e8ed352
   vtype: other
 - name: Sorghum ontology
   prefix: co_324
@@ -18962,6 +18964,8 @@ database:
     version: '2026-12-24'
   - retrieved: '2026-12-27'
     version: '2026-12-25'
+  - retrieved: '2026-12-28'
+    version: '2026-12-26'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp
