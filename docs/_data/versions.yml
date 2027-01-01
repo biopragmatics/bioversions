@@ -1,7 +1,7 @@
 annotations:
   author: runner
-  date: '2026-12-31'
-  revision: 1560
+  date: '2027-01-01'
+  revision: 1561
 database:
 - name: A nomenclatural ontology for biological names
   prefix: nomen
@@ -1618,6 +1618,9 @@ database:
   - homepage: https://antibodyregistry.org/
     retrieved: '2026-12-31'
     version: '2026-12-30'
+  - homepage: https://antibodyregistry.org/
+    retrieved: '2027-01-01'
+    version: '2026-12-31'
   vtype: date
 - name: Apollo Structured Vocabulary
   prefix: apollosv
@@ -2008,6 +2011,9 @@ database:
   - homepage: https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.264
     retrieved: '2026-12-01'
     version: 5.0.264
+  - homepage: https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.265
+    retrieved: '2027-01-01'
+    version: 5.0.265
   vtype: semver
 - name: Bioinformatics operations, data types, formats, identifiers and topics
   prefix: edam
@@ -2833,6 +2839,8 @@ database:
     version: '2026-11-01'
   - retrieved: '2026-12-01'
     version: '2026-12-01'
+  - retrieved: '2027-01-01'
+    version: '2027-01-01'
   vtype: date
 - name: clinical LABoratory Ontology
   prefix: labo
@@ -6522,6 +6530,9 @@ database:
   - date: '2026-10-01'
     retrieved: '2026-10-01'
     version: '120.0'
+  - date: '2027-01-01'
+    retrieved: '2027-01-01'
+    version: '121.0'
   vtype: semver_minor
 - name: Kinetic Simulation Algorithm Ontology
   prefix: biomodels.kisao
@@ -10479,6 +10490,10 @@ database:
     homepage: https://www.pombase.org/data/releases/pombase-2026-12-01/
     retrieved: '2026-12-01'
     version: '2026-12-01'
+  - date: '2027-01-01'
+    homepage: https://www.pombase.org/data/releases/pombase-2027-01-01/
+    retrieved: '2027-01-01'
+    version: '2027-01-01'
   vtype: date
 - name: Population and Community Ontology
   prefix: pco
@@ -10843,6 +10858,9 @@ database:
   - homepage: https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2026-12-01
     retrieved: '2026-12-01'
     version: '2026-12-01'
+  - homepage: https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2027-01-01
+    retrieved: '2027-01-01'
+    version: '2027-01-01'
   vtype: date
 - name: Radiation Biology Ontology
   prefix: rbo
@@ -18981,6 +18999,8 @@ database:
     version: '2026-12-28'
   - retrieved: '2026-12-31'
     version: '2026-12-29'
+  - retrieved: '2027-01-01'
+    version: '2026-12-30'
   vtype: date
 - name: Zebrafish Phenotype Ontology
   prefix: zp

@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1560,
-    "date": "2026-12-31",
+    "revision": 1561,
+    "date": "2027-01-01",
     "author": "runner"
   },
   "database": [
@@ -2731,6 +2731,11 @@
           "retrieved": "2026-12-31",
           "version": "2026-12-30",
           "homepage": "https://antibodyregistry.org/"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "2026-12-31",
+          "homepage": "https://antibodyregistry.org/"
         }
       ],
       "vtype": "date"
@@ -3433,6 +3438,11 @@
           "retrieved": "2026-12-01",
           "version": "5.0.264",
           "homepage": "https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.264"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "5.0.265",
+          "homepage": "https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.265"
         }
       ],
       "vtype": "semver"
@@ -4951,6 +4961,10 @@
         {
           "retrieved": "2026-12-01",
           "version": "2026-12-01"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "2027-01-01"
         }
       ],
       "vtype": "date"
@@ -11615,6 +11629,11 @@
           "retrieved": "2026-10-01",
           "version": "120.0",
           "date": "2026-10-01"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "121.0",
+          "date": "2027-01-01"
         }
       ],
       "vtype": "semver_minor"
@@ -18875,6 +18894,12 @@
           "version": "2026-12-01",
           "homepage": "https://www.pombase.org/data/releases/pombase-2026-12-01/",
           "date": "2026-12-01"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "2027-01-01",
+          "homepage": "https://www.pombase.org/data/releases/pombase-2027-01-01/",
+          "date": "2027-01-01"
         }
       ],
       "vtype": "date"
@@ -19522,6 +19547,11 @@
           "retrieved": "2026-12-01",
           "version": "2026-12-01",
           "homepage": "https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2026-12-01"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "2027-01-01",
+          "homepage": "https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Monthly/2027-01-01"
         }
       ],
       "vtype": "date"
@@ -35141,6 +35171,10 @@
         {
           "retrieved": "2026-12-31",
           "version": "2026-12-29"
+        },
+        {
+          "retrieved": "2027-01-01",
+          "version": "2026-12-30"
         }
       ],
       "vtype": "date"
