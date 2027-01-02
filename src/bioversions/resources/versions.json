@@ -1,7 +1,7 @@
 {
   "annotations": {
-    "revision": 1561,
-    "date": "2027-01-01",
+    "revision": 1562,
+    "date": "2027-01-02",
     "author": "runner"
   },
   "database": [
@@ -9559,6 +9559,12 @@
           "version": "2026-07-26",
           "homepage": "http://archive.geneontology.org/full/2026-07-26/",
           "date": "2026-07-26"
+        },
+        {
+          "retrieved": "2027-01-02",
+          "version": "2026-11-30",
+          "homepage": "http://archive.geneontology.org/full/2026-11-30/",
+          "date": "2026-11-30"
         }
       ],
       "vtype": "date"
@@ -21514,6 +21520,10 @@
         {
           "retrieved": "2026-10-02",
           "version": "2026-10-01"
+        },
+        {
+          "retrieved": "2027-01-02",
+          "version": "2027-01-01"
         }
       ],
       "vtype": "date"
